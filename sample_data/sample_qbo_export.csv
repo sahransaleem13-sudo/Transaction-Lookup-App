@@ -1,0 +1,46 @@
+Sample Client Pty Ltd,,,,,,,,,,,
+Transaction detail by GST Code,,,,,,,,,,,
+"July-September, 2026",,,,,,,,,,,
+,,,,,,,,,,,
+,Transaction date,Transaction type,No.,Name,Description,Account Name,Tax amount,Taxable amount,Gross Total,Balance,Adj
+BAS-W1,,,,,,,,,,,
+,14/07/2026,Journal Entry,Closing Entry 2027,,Wages Expense for pay period ending 31/07/2026 (SAMPLE CLIENT PTY LTD),Wages Expense,0,-2500,-2500,-2500,No
+,14/08/2026,Journal Entry,Closing Entry 2028,,Wages Expense for pay period ending 31/08/2026 (SAMPLE CLIENT PTY LTD),Wages Expense,0,-2500,-2500,-5000,No
+Total for BAS-W1,,,,,,,0,-5000,,,
+BAS-W2,,,,,,,,,,,
+,14/07/2026,Journal Entry,Closing Entry 2027,,PAYE Liability for pay period ending 31/07/2026,PAYG Liability,0,300,300,300,No
+,14/08/2026,Journal Entry,Closing Entry 2028,,PAYE Liability for pay period ending 31/08/2026,PAYG Liability,0,300,300,600,No
+Total for BAS-W2,,,,,,,0,600,,,
+GST free,,,,,,,,,,,
+,01/07/2026,Deposit,,,Direct Credit 421520 SUNRISE CARE P LTD INV010001,Sales,0,250,250,250,No
+,01/07/2026,Deposit,,,Direct Credit 141000 NORTH COAST CARE 010002,Sales,0,180.5,180.5,430.5,No
+,03/07/2026,Deposit,,,Fast Transfer From JOHN SAMPLE INV-010003 INV-010003,Sales,0,300,300,730.5,No
+,06/07/2026,Deposit,,,Direct Credit 492433 EXAMPLE HEALTH FUND INV-010004,Sales,0,320,320,1050.5,No
+Total for GST free,,,,,,,0,1050.5,,,
+GST free purchases,,,,,,,,,,,
+,02/07/2026,Expense,,,Transfer To Jane Contractor CommBiz Payment for Invoice 0001,Contractor Expenses (non salary),0,-280,-280,-280,No
+,02/07/2026,Expense,,,Transfer To Sam Example CommBiz INV-SC-001,Contractor Expenses (non salary),0,-1500,-1500,-1780,No
+,15/07/2026,Expense,,,COPP PARKING ST KILDA  AU Card xx0000 Value Date: 12/07/2026,Travel expenses,0,-20,-20,-1800,No
+,17/07/2026,Expense,,,FACEBK *ABC123XY5N2 fb.me/ads  IE Card xx0000 AUD 3.00 Value Date: 14/07/2026,Advertising and marketing,0,-3,-3,-1803,No
+,17/07/2026,Expense,,,FACEBK *DEF456ZW5N2 fb.me/ads  IE Card xx0000 AUD 5.00 Value Date: 15/07/2026,Advertising and marketing,0,-5,-5,-1808,No
+Total for GST free purchases,,,,,,,0,-1808,,,
+GST on purchases,,,,,,,,,,,
+,01/07/2026,Expense,,,SPLOSE PTY LTD ADELAIDE  AU Card xx0000 Value Date: 29/06/2026,Subscriptions,-1.62,-16.18,-17.8,-17.8,No
+,02/07/2026,Expense,,Microsoft,Microsoft-G000000001 Sydney  AU Card xx0000 Value Date: 30/06/2026,Subscriptions,-1.96,-19.64,-21.6,-39.4,No
+,04/07/2026,Expense,,,TELSTRA SERVICES MELBOURNE  AU Card xx0000 Value Date: 02/07/2026,Telephone & internet expenses,-6.73,-67.27,-74,-113.4,No
+,11/07/2026,Expense,,LinkedIn,LinkedIn*P0000000000 00000000000  AU Card xx0000 Value Date: 08/07/2026,Advertising and marketing,-5,-49.99,-54.99,-168.39,No
+,14/07/2026,Expense,,,Transfer To Example Mgmt Pty Ltd CommBiz Paying for invoice 202607SC003,Management fee,-190.91,-1909.09,-2100,-2268.39,No
+,17/07/2026,Expense,,,TELSTRA SERVICES MELBOURNE  AU Card xx0000 Value Date: 15/07/2026,Telephone & internet expenses,-5.82,-58.18,-64,-2332.39,No
+Total for GST on purchases,,,,,,,-212.04,-2120.35,,,
+Out of Scope,,,,,,,,,,,
+,03/07/2026,Expense,,,Direct Debit 507519 Anytime Fitness A00AA1B00CDE,Director Loan,0,-25.95,-25.95,-25.95,No
+,15/07/2026,Expense,,,COMMBIZ FEES TRANS FEES-0000000,Bank charges and fees,0,-9.3,-9.3,-35.25,No
+,17/07/2026,Expense,,,Direct Debit 507519 Anytime Fitness A00FF2G00HIJ,Director Loan,0,-25.95,-25.95,-61.2,No
+,28/07/2026,Expense,,,Transfer To Director Name CommBiz DirectorSalaryJuly26,Payroll clearing,0,-3000,-3000,-3061.2,No
+,31/07/2026,Expense,,,Direct Debit 513418 PRECISION CH 000000000000000000,Superannuation payable,0,-400,-400,-3461.2,No
+,05/08/2026,Expense,,,International Transaction Fee Value Date: 01/08/2026,Bank charges and fees,0,-2.5,-2.5,-3463.7,No
+Total for Out of Scope,,,,,,,0,-3463.7,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
+"Accrual Basis Wednesday, 18 November 2026 06:51 AM GMT+11:00",,,,,,,,,,,
